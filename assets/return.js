@@ -12,6 +12,8 @@
     if (document.querySelector('dialog[open]')) return true;
     if (document.body && document.body.classList.contains('is-locked')) return true;
     if (document.querySelector('.nav.is-open')) return true;
+    /* 演示D：移动端菜单展开时 header 会带上 open。 */
+    if (document.querySelector('header.open')) return true;
     return false;
   }
 
@@ -31,7 +33,7 @@
     });
   }
 
-  var targets = [document.body, document.querySelector('.nav'), document.getElementById('reserveDialog')];
+  var targets = [document.body, document.querySelector('.nav'), document.querySelector('header'), document.getElementById('reserveDialog')];
   Array.prototype.forEach.call(document.querySelectorAll('dialog'), function (d) {
     if (targets.indexOf(d) === -1) targets.push(d);
   });

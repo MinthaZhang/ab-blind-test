@@ -1,5 +1,5 @@
 /* =========================================================
-   双页盲测 · 导航页
+   多页盲测 · 导航页
    中性纸张 / 墨色 / 信号橙，刻意独立于任一演示页的视觉语言
    ========================================================= */
 
@@ -93,13 +93,13 @@ svg { display: block; }
 
 .brand { display: inline-flex; align-items: center; gap: 13px; }
 .brand__mark {
-  width: 44px;
+  width: 48px;
   height: 44px;
   flex: none;
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: baseline;
-  padding: 0 8px;
+  padding: 0 7px;
   background: var(--ink);
   color: var(--paper);
   border-radius: 3px;
@@ -233,8 +233,18 @@ h1 em { font-style: normal; color: var(--accent); }
 /* ---------- Specimen cards ---------- */
 .specimens {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(16px, 2vw, 28px);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 1.55vw, 24px);
+}
+
+.specimens__empty {
+  grid-column: 1 / -1;
+  padding: 28px 24px;
+  border: 1.5px dashed var(--line-strong);
+  border-radius: 3px;
+  background: var(--card);
+  color: var(--ink-2);
+  font-size: 14px;
 }
 
 .specimen {
@@ -243,8 +253,8 @@ h1 em { font-style: normal; color: var(--accent); }
   isolation: isolate;
   display: flex;
   flex-direction: column;
-  min-height: clamp(330px, 41vh, 470px);
-  padding: clamp(20px, 2.2vw, 30px);
+  min-height: clamp(310px, 38vh, 400px);
+  padding: clamp(18px, 1.7vw, 26px);
   background: var(--card);
   border: 1.5px solid var(--ink);
   border-radius: 3px;
@@ -256,7 +266,6 @@ h1 em { font-style: normal; color: var(--accent); }
   animation: rise .85s var(--ease) both;
   animation-delay: var(--delay);
 }
-.specimen:nth-child(2) { --delay: .36s; }
 
 .specimen__top { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
 .specimen__no { font-family: var(--mono); font-size: 10.5px; font-weight: 500; letter-spacing: .15em; color: var(--ink-2); white-space: nowrap; }
@@ -285,14 +294,14 @@ h1 em { font-style: normal; color: var(--accent); }
   flex: 1;
   display: flex;
   align-items: center;
-  min-height: 150px;
+  min-height: 132px;
   padding-block: 8px;
 }
 .specimen__letter {
   display: block;
   margin-left: -.055em;
   font-family: Georgia, "Times New Roman", var(--serif);
-  font-size: clamp(10rem, 16.5vw, 16.5rem);
+  font-size: clamp(8.5rem, 13.5vw, 14rem);
   font-weight: 700;
   line-height: .76;
   letter-spacing: -.07em;
@@ -323,20 +332,20 @@ h1 em { font-style: normal; color: var(--accent); }
   border-top: 1px solid var(--line);
   transition: border-color .3s ease;
 }
-.specimen__kicker { display: block; font-size: 12px; font-weight: 500; letter-spacing: .08em; color: var(--muted); transition: color .3s ease; }
+.specimen__kicker { display: block; font-size: 12px; font-weight: 500; letter-spacing: .08em; color: var(--muted); white-space: nowrap; transition: color .3s ease; }
 .specimen__title h2 {
   margin-top: 3px;
   font-family: var(--serif);
-  font-size: clamp(1.85rem, 2.9vw, 2.65rem);
+  font-size: clamp(1.55rem, 2.15vw, 2.1rem);
   font-weight: 900;
   line-height: 1.15;
   letter-spacing: -.035em;
   white-space: nowrap;
 }
-.specimen__cta { display: inline-flex; align-items: center; gap: 11px; padding-bottom: 3px; font-size: 13.5px; font-weight: 600; letter-spacing: .03em; white-space: nowrap; }
+.specimen__cta { display: inline-flex; align-items: center; gap: 8px; padding-bottom: 3px; font-size: 13px; font-weight: 600; letter-spacing: .03em; white-space: nowrap; }
 .specimen__cta i {
-  width: 44px;
-  height: 44px;
+  width: 38px;
+  height: 38px;
   display: grid;
   place-items: center;
   flex: none;
@@ -344,7 +353,7 @@ h1 em { font-style: normal; color: var(--accent); }
   border-radius: 50%;
   transition: background-color .3s ease, color .3s ease, transform .45s var(--ease);
 }
-.specimen__cta svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; transition: transform .45s var(--ease); }
+.specimen__cta svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; transition: transform .45s var(--ease); }
 
 /* Hover & active */
 @media (hover: hover) {
@@ -414,9 +423,21 @@ h1 em { font-style: normal; color: var(--accent); }
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1120px) {
+/* 四列宽度有限时只保留箭头，避免卡片底部标题与按钮互相挤压 */
+@media (min-width: 1200px) and (max-width: 1366px) {
+  .specimen__cta span { display: none; }
+}
+
+@media (max-width: 1199px) {
   .intro { grid-template-columns: minmax(0, 1.3fr) minmax(300px, .78fr); gap: 44px; }
-  .specimen__letter { font-size: clamp(9rem, 16.5vw, 13.5rem); }
+  .specimens { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2vw, 26px); }
+  .specimen { min-height: clamp(300px, 34vh, 370px); padding: clamp(20px, 2.2vw, 30px); }
+  .specimen__body { min-height: 140px; }
+  .specimen__letter { font-size: clamp(9rem, 17vw, 13rem); }
+  .specimen__title h2 { font-size: clamp(1.85rem, 2.9vw, 2.65rem); }
+  .specimen__cta { font-size: 13.5px; gap: 11px; }
+  .specimen__cta i { width: 44px; height: 44px; }
+  .specimen__cta svg { width: 19px; height: 19px; }
 }
 
 @media (max-width: 960px) {
@@ -441,7 +462,7 @@ h1 em { font-style: normal; color: var(--accent); }
 @media (max-width: 720px) {
   .topbar { min-height: 72px; gap: 12px; }
   .brand { gap: 11px; }
-  .brand__mark { width: 40px; height: 40px; line-height: 40px; font-size: 14px; box-shadow: 2px 2px 0 rgba(255, 91, 51, .9); }
+  .brand__mark { width: 44px; height: 40px; line-height: 40px; font-size: 14px; padding: 0 6px; box-shadow: 2px 2px 0 rgba(255, 91, 51, .9); }
   .brand__text strong { font-size: 14px; letter-spacing: .12em; }
   .brand__text small { font-size: 8.5px; letter-spacing: .14em; }
   .topbar__link { display: none; }
@@ -456,14 +477,27 @@ h1 em { font-style: normal; color: var(--accent); }
   .steps { grid-template-columns: minmax(0, 1fr); gap: 13px; margin-top: 13px; }
   .steps p { font-size: 13px; }
 
-  .specimens { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  .specimen { min-height: 300px; padding: 19px 20px 20px; box-shadow: 4px 4px 0 0 rgba(23, 23, 23, .16); }
-  .specimen__body { min-height: 120px; padding-block: 6px; }
-  .specimen__letter { font-size: clamp(8rem, 34vw, 11.5rem); }
-  .specimen__foot { padding-top: 14px; }
-  .specimen__title h2 { font-size: clamp(1.8rem, 8vw, 2.25rem); }
-  .specimen__cta { font-size: 13px; gap: 9px; }
-  .specimen__cta i { width: 42px; height: 42px; }
+  .specimens { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .specimen {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "top top" "body foot";
+    column-gap: 14px;
+    align-items: end;
+    min-height: 0;
+    padding: 15px 16px 16px 18px;
+    box-shadow: 4px 4px 0 0 rgba(23, 23, 23, .16);
+  }
+  .specimen__top { grid-area: top; }
+  .specimen__body { grid-area: body; min-height: 0; padding: 10px 0 0; }
+  .specimen__letter { font-size: clamp(5.4rem, 24vw, 7rem); line-height: .78; }
+  .specimen__stamp { display: none; }
+  .specimen__foot { grid-area: foot; align-items: flex-end; gap: 8px; padding: 0 0 4px; border-top: 0; }
+  .specimen__kicker { font-size: 11px; letter-spacing: .06em; }
+  .specimen__title h2 { margin-top: 1px; font-size: clamp(1.45rem, 7vw, 1.75rem); }
+  .specimen__cta { gap: 0; padding-bottom: 2px; }
+  .specimen__cta span { display: none; }
+  .specimen__cta i { width: 40px; height: 40px; }
 
   .foot { flex-direction: column; align-items: flex-start; gap: 9px; padding: 15px 0 22px; }
   .foot__meta { flex-wrap: wrap; white-space: normal; gap: 6px 14px; }
@@ -472,8 +506,9 @@ h1 em { font-style: normal; color: var(--accent); }
 @media (max-width: 380px) {
   .brand__text small { display: none; }
   h1 { font-size: 3.2rem; }
-  .specimen { min-height: 282px; padding: 17px 17px 18px; }
+  .specimen { column-gap: 10px; padding: 13px 14px 14px 15px; }
   .specimen__no { font-size: 10px; letter-spacing: .1em; }
+  .specimen__letter { font-size: clamp(4.8rem, 23vw, 6rem); }
   .specimen__cta span { display: none; }
 }
 

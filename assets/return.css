@@ -1,5 +1,5 @@
 /* 盲测导航 · 演示页共用「返回盲测导航」控件
-   两个演示页使用同一套样式与位置，避免干扰盲测对比。 */
+   所有演示页使用同一套样式与位置，避免干扰盲测对比。 */
 
 .blind-return {
   position: fixed;
@@ -69,6 +69,21 @@
     font-size: 12px;
   }
   .blind-return__icon { width: 28px; height: 28px; }
+}
+
+/* 演示C：底部居中的提示条在窄屏上与左下角返回按钮有重叠，出现时整体上移避让。 */
+@media (max-width: 640px) {
+  .toast { bottom: 80px; }
+}
+
+/* 演示D：首页左下角有固定分页（桌面距底 5.8%，窄屏为 3% 且居中）。
+   仅该页的返回按钮上移，停在分页上方，避免遮住「上一款」按钮。 */
+.blind-return--lift { bottom: calc(5.8% + 54px); }
+@media (max-width: 900px), (max-aspect-ratio: 1 / 1) {
+  .blind-return--lift { bottom: calc(3% + 50px); }
+}
+@media (max-width: 520px) {
+  .blind-return--lift { bottom: calc(3% + 48px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
