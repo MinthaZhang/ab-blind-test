@@ -1,0 +1,76 @@
+/* 盲测导航 · 演示页共用「返回盲测导航」控件
+   两个演示页使用同一套样式与位置，避免干扰盲测对比。 */
+
+.blind-return {
+  position: fixed;
+  left: max(16px, env(safe-area-inset-left, 0px));
+  bottom: max(16px, env(safe-area-inset-bottom, 0px));
+  z-index: 2147483000;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  height: 42px;
+  padding: 0 16px 0 6px;
+  border: 1px solid rgba(23, 23, 23, .14);
+  border-radius: 999px;
+  background: rgba(251, 250, 246, .95);
+  color: #171717;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, .24), 0 1px 0 rgba(255, 255, 255, .7) inset;
+  font-family: "Noto Sans SC", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  text-decoration: none;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  transition: opacity .25s ease, transform .25s cubic-bezier(.22, .75, .2, 1), box-shadow .25s ease, background-color .2s ease, visibility 0s linear;
+}
+.blind-return,
+.blind-return:visited { color: #171717; }
+
+.blind-return__icon {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 50%;
+  background: #171717;
+  color: #fbfaf6;
+  transition: transform .3s cubic-bezier(.22, .75, .2, 1);
+}
+.blind-return__icon svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.blind-return:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, .28), 0 1px 0 rgba(255, 255, 255, .8) inset;
+}
+.blind-return:hover .blind-return__icon { transform: translateX(-2px); }
+.blind-return:active { transform: translateY(0); }
+.blind-return:focus-visible { outline: 3px solid #ff5b33; outline-offset: 3px; }
+
+.blind-return.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(8px);
+  transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s;
+}
+
+@media (max-width: 520px) {
+  .blind-return {
+    left: max(12px, env(safe-area-inset-left, 0px));
+    bottom: max(12px, env(safe-area-inset-bottom, 0px));
+    height: 40px;
+    padding-right: 13px;
+    font-size: 12px;
+  }
+  .blind-return__icon { width: 28px; height: 28px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blind-return, .blind-return__icon { transition-duration: .001ms; }
+}

@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>祖冲之科技 · 水，是最古老的算力 | 水碓磨 M1 · 千里船 S1</title>
+<meta name="description" content="祖冲之科技 2027 春季发布：把公元五世纪的机械原理重新做成产品。水碓磨 M1——一台水轮驱动舂碓与石磨；千里船 S1——不借风，纯人力踏轮驱动的明轮船。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090d12'/%3E%3Ctext x='32' y='46' font-size='42' font-family='Georgia,serif' fill='%2357dcc0' text-anchor='middle'%3Eπ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="../assets/return.css">
+<script>document.documentElement.classList.add('js');addEventListener('load',function(){document.body.classList.add('loaded')});setTimeout(function(){document.body.classList.add('loaded')},900);</script>
+</head>
+<body>
+
+<div class="scroll-progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="祖冲之科技 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20.5" fill="none" stroke="currentColor" stroke-opacity=".4"/><circle cx="22" cy="22" r="16" fill="none" stroke="currentColor" stroke-opacity=".16" stroke-dasharray="1 4"/><text x="22" y="30.5" text-anchor="middle">π</text></svg>
+      </span>
+      <span class="brand-txt">祖冲之科技<em>ZU CHONGZHI TECHNOLOGY</em></span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#mill">水碓磨 M1</a>
+      <a href="#ship">千里船 S1</a>
+      <a href="#drive">传动架构</a>
+      <a href="#specs">规格</a>
+      <a href="#heritage">沿革</a>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn-sm" href="#launch">预约发布会</a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="#mill">水碓磨 M1</a>
+    <a href="#ship">千里船 S1</a>
+    <a href="#drive">传动架构</a>
+    <a href="#specs">规格</a>
+    <a href="#heritage">沿革</a>
+    <a class="btn" href="#launch">预约发布会</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-grid"></div>
+    <div class="hero-spot spot-a"></div>
+    <div class="hero-spot spot-b"></div>
+  </div>
+
+  <div class="hero-inner container">
+    <div class="hero-copy">
+      <p class="eyebrow hero-in" style="--d:.05s"><span class="pulse"></span>祖冲之科技 · 2027 春季新品发布</p>
+      <h1 class="hero-title">
+        <span class="hl"><span class="hero-in" style="--d:.14s">水，是最古老的</span></span>
+        <span class="hl"><span class="hero-in" style="--d:.24s"><em>算力</em><i>。</i></span></span>
+      </h1>
+      <p class="hero-lede hero-in" style="--d:.36s">公元五世纪，祖冲之把圆周率算到了小数点后第七位，也把一条河接进了生产。今天，我们重新发布他的两件作品——<b>水碓磨 M1</b> 与 <b>千里船 S1</b>。</p>
+      <div class="hero-actions hero-in" style="--d:.46s">
+        <a class="btn" href="#mill"><span>探索水碓磨 M1</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn btn-ghost" href="#launch">预约现场席位</a>
+      </div>
+      <dl class="hero-facts hero-in" style="--d:.56s">
+        <div><dt>π</dt><dd>领先世界约 900 年</dd></div>
+        <div><dt>2</dt><dd>件作品 · 1 套传动原理</dd></div>
+        <div><dt>0</dt><dd>燃料 · 0 排放</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <svg class="hero-svg" viewBox="0 0 720 720">
+        <defs>
+          <radialGradient id="hGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#2fbfa6" stop-opacity=".26"/>
+            <stop offset="52%" stop-color="#2fbfa6" stop-opacity=".07"/>
+            <stop offset="100%" stop-color="#2fbfa6" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="hPi" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#f6ead0"/><stop offset="55%" stop-color="#dcae6a"/><stop offset="100%" stop-color="#b9823f"/>
+          </linearGradient>
+          <path id="hRingA" d="M 360 360 m -252 0 a 252 252 0 1 1 504 0 a 252 252 0 1 1 -504 0"/>
+          <path id="hRingB" d="M 360 360 m -180 0 a 180 180 0 1 1 360 0 a 180 180 0 1 1 -360 0"/>
+        </defs>
+        <circle cx="360" cy="360" r="352" fill="url(#hGlow)"/>
+        <circle cx="360" cy="360" r="326" fill="none" stroke="#ece7dc" stroke-opacity=".18" stroke-width="1" stroke-dasharray="1.5 9"/>
+        <g class="h-ticks" data-gen="heroTicks"></g>
+        <circle cx="360" cy="360" r="288" fill="none" stroke="#57dcc0" stroke-opacity=".3" stroke-width="1"/>
+        <g class="h-spin h-spin-a">
+          <circle cx="360" cy="360" r="296" fill="none" stroke="#57dcc0" stroke-opacity=".7" stroke-width="2" stroke-dasharray="150 400 30 220 80 1050" stroke-linecap="round"/>
+        </g>
+        <g class="h-spin h-spin-b">
+          <circle cx="360" cy="360" r="310" fill="none" stroke="#d9a862" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="2 14"/>
+        </g>
+        <g class="h-spin h-spin-c">
+          <text class="h-ringtext"><textPath href="#hRingA" startOffset="0" textLength="1568" lengthAdjust="spacing">3.14159265358979323846264338327950288419716939937510 · 3.14159265358979323846264338327950288419716939937510 ·</textPath></text>
+        </g>
+        <g class="h-spin h-spin-d">
+          <text class="h-ringtext h-ringtext-sm"><textPath href="#hRingB" startOffset="0" textLength="1108" lengthAdjust="spacing">ZU CHONGZHI TECHNOLOGY · 祖冲之科技 · EST. 429 · π DAY 2027 · 355 / 113 ·</textPath></text>
+        </g>
+        <g class="h-cross">
+          <line x1="360" y1="26" x2="360" y2="150"/><line x1="360" y1="570" x2="360" y2="694"/>
+          <line x1="26" y1="360" x2="150" y2="360"/><line x1="570" y1="360" x2="694" y2="360"/>
+        </g>
+        <g class="h-orbit h-orbit-a"><circle cx="360" cy="64" r="5" fill="#d9a862"/><circle cx="360" cy="64" r="12" fill="none" stroke="#d9a862" stroke-opacity=".4"/></g>
+        <g class="h-orbit h-orbit-b"><circle cx="360" cy="88" r="3" fill="#57dcc0"/></g>
+        <circle cx="360" cy="360" r="150" fill="#06080b" fill-opacity=".55"/>
+        <circle cx="360" cy="360" r="150" fill="none" stroke="#ece7dc" stroke-opacity=".14"/>
+        <text class="h-pi" x="356" y="424" text-anchor="middle">π</text>
+        <text class="h-const" x="360" y="478" text-anchor="middle">3.1415926 — 3.1415927</text>
+        <text class="h-const h-const-2" x="360" y="506" text-anchor="middle">密率 355 / 113 · 约率 22 / 7</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="hero-foot container" aria-hidden="true">
+    <span class="hero-scroll">SCROLL<i></i></span>
+    <span class="hero-coord">建康 · 新亭江 · 北纬 31°58′</span>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats" aria-label="关键数据">
+  <div class="container stats-grid">
+    <div class="stat reveal">
+      <span class="stat-k">CONSTANT · 圆周率</span>
+      <b class="stat-v"><span data-count="3.1415926" data-dec="7">3.1415926</span></b>
+      <p>算至小数点后七位，这一纪录保持了约九百年。</p>
+    </div>
+    <div class="stat reveal" style="--d:.08s">
+      <span class="stat-k">MILV · 密率</span>
+      <b class="stat-v stat-v-frac">355<i>/</i>113</b>
+      <p>以分数逼近 π 的世界最佳值，日本沿用千年，称「祖率」。</p>
+    </div>
+    <div class="stat reveal" style="--d:.16s">
+      <span class="stat-k">RANGE · 千里船日行</span>
+      <b class="stat-v"><span data-count="130" data-suffix="+">130+</span><u>里</u></b>
+      <p>「日行百余里」——《南史》。按 1 里 ≈ 416 m 折算，约 54 公里。</p>
+    </div>
+    <div class="stat reveal" style="--d:.24s">
+      <span class="stat-k">DRIVE · 一水轮驱动</span>
+      <b class="stat-v"><span data-count="8">8</span><u>碓</u></b>
+      <p>一具立式水轮带动八具碓、两盘磨（复原设计）。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto">
+  <div class="container manifesto-grid">
+    <blockquote class="reveal">
+      <p class="mq"><span class="mq-big">史料只用了十一个字记录它：</span><br>「于乐游苑造水碓磨，世祖亲自临视。」</p>
+      <cite>——《南史·祖冲之传》</cite>
+    </blockquote>
+    <div class="manifesto-side reveal" style="--d:.12s">
+      <p>没有图纸，没有参数，甚至没有留下一枚齿轮。</p>
+      <p>于是我们把文献、出土器物与同时代的机械原理放在一起，重新设计了它：该有多少齿，该用多长的杠杆，该让水从哪一侧来。</p>
+      <p>然后，像发布任何一件新产品一样——把它拆开，再装回去。</p>
+      <span class="sign">祖冲之科技 · 机械考据组</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCT 01 · 水碓磨 ============ -->
+<section class="product" id="mill">
+  <div class="container">
+    <header class="product-head reveal">
+      <div class="p-index"><span class="p-no">01</span><i class="p-rule"></i><span class="p-kicker">PRODUCT · 水力加工中心</span></div>
+      <div class="p-head-grid">
+        <h2 class="p-title">水碓磨<span class="p-model">M1</span></h2>
+        <div class="p-side">
+          <p class="p-sub">一台水轮，同时驱动舂碓与石磨。上游来水，下游出米、出面。</p>
+          <ul class="p-chips"><li>舂米脱壳</li><li>磨麦成粉</li><li>八碓同驱</li><li>零燃料</li></ul>
+        </div>
+      </div>
+    </header>
+
+    <div class="stage reveal" style="--d:.08s">
+      <div class="stage-grid">
+        <div class="stage-canvas" id="millScene">
+          <div class="stage-tools">
+            <button class="tbtn is-on" data-run aria-pressed="true"><i class="ic ic-play"></i><span data-run-label>运行中</span></button>
+            <button class="tbtn" data-explode aria-pressed="false"><i class="ic ic-explode"></i><span data-explode-label>拆解视图</span></button>
+          </div>
+          <div class="hud hud-m1">
+            <span class="hud-cap">WHEEL · 水轮</span>
+            <span class="hud-num"><b>8.0</b><i>rpm</i></span>
+          </div>
+          <div class="hud hud-m2">
+            <span class="hud-cap">STRIKE · 落击</span>
+            <span class="hud-num"><b>24</b><i>次/分</i></span>
+          </div>
+          <div class="hud hud-m3">
+            <span class="hud-cap">MILL · 磨盘</span>
+            <span class="hud-num"><b>16.0</b><i>rpm</i></span>
+          </div>
+          <p class="stage-note" data-hint>点击任意部件，或从右侧列表查看说明</p>
+
+          <!-- ======= 水碓磨 SVG ======= -->
+          <svg class="machine" id="millSvg" viewBox="-60 -40 1320 840" role="img" aria-label="水碓磨 M1 侧视结构示意图：立式水轮经主轴、拨板凸轮、碓杆与齿轮组驱动石碓与石磨">
+            <defs>
+              <linearGradient id="mWater" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2fc7ac" stop-opacity=".30"/>
+                <stop offset=".5" stop-color="#1b8f80" stop-opacity=".10"/>
+                <stop offset="1" stop-color="#1b8f80" stop-opacity=".02"/>
+              </linearGradient>
+              <linearGradient id="mShaft" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#33505a"/><stop offset=".45" stop-color="#1a2d36"/><stop offset="1" stop-color="#0c161b"/>
+              </linearGradient>
+              <linearGradient id="mGoldG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#4a3719"/><stop offset="1" stop-color="#20170a"/>
+              </linearGradient>
+              <linearGradient id="mStone" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#182c36"/><stop offset="1" stop-color="#0b1419"/>
+              </linearGradient>
+              <pattern id="mGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+                <path d="M48 0H0V48" fill="none" stroke="#e9e2d0" stroke-opacity=".045" stroke-width="1"/>
+              </pattern>
+            </defs>
+
+            <!-- backdrop -->
+            <g class="backdrop" aria-hidden="true">
+              <rect x="-60" y="-40" width="1320" height="840" fill="url(#mGrid)"/>
+              <ellipse cx="640" cy="612" rx="520" ry="24" fill="#000" opacity=".4"/>
+              <line x1="336" y1="600" x2="1200" y2="600" class="ln2"/>
+              <g data-gen="millRuler" opacity=".55"></g>
+              <text x="640" y="656" class="svg-note">DATUM 0.0 · 建康 乐游苑 · 复原剖面示意</text>
+            </g>
+
+            <!-- flume -->
+            <g class="part" data-part="flume" style="--pd:.02s">
+              <path class="ln" fill="none" d="M -14 430 L -14 556 Q -14 566 -4 566 L 330 566 Q 340 566 340 556 L 340 430"/>
+              <rect x="-12" y="430" width="350" height="133" fill="url(#mWater)"/>
+              <g class="wave-drift"><path class="water-line" d="M -14 430 Q 6 422 26 430 T 66 430 T 106 430 T 146 430 T 186 430 T 226 430 T 266 430 T 306 430 T 346 430"/></g>
+              <g class="wave-drift wave-drift-2"><path class="water-line water-line-2" d="M -14 436 Q 6 428 26 436 T 66 436 T 106 436 T 146 436 T 186 436 T 226 436 T 266 436 T 306 436 T 346 436"/></g>
+              <g class="inflow">
+                <path class="flowdash" d="M -58 446 L 118 446"/>
+                <path class="flowdash" d="M -58 462 L 96 462" style="animation-delay:-.4s"/>
+                <path class="flowdash" d="M -58 478 L 74 478" style="animation-delay:-.8s"/>
+              </g>
+              <text x="-14" y="596" class="svg-note flume-cap">上游来水 · 0.5 m/s</text>
+            </g>
+
+            <!-- static frame -->
+            <g class="frame">
+              <rect x="330" y="600" width="872" height="16" rx="6" class="f-m ln"/>
+              <line x1="358" y1="608" x2="1176" y2="608" class="ln3" stroke-dasharray="3 9"/>
+              <rect x="663" y="216" width="16" height="384" class="f-d ln"/>
+              <rect x="721" y="216" width="16" height="384" class="f-d ln"/>
+              <rect x="646" y="196" width="108" height="22" rx="5" class="f-m ln"/>
+              <path class="ln2" d="M 671 470 L 606 600 M 729 470 L 794 600"/>
+              <circle cx="700" cy="222" r="6" class="f-gold"/>
+            </g>
+
+            <!-- wheel -->
+            <g class="part" data-part="wheel" style="--pd:0s">
+              <g class="rot" data-rot="wheel">
+                <circle cx="160" cy="310" r="108" fill="none" stroke="#0f1b23" stroke-width="32"/>
+                <circle cx="160" cy="310" r="124" class="ln"/>
+                <circle cx="160" cy="310" r="92" class="ln2"/>
+                <g data-gen="wheelSpokes"></g>
+                <circle cx="160" cy="310" r="30" class="f-m ln"/>
+                <circle cx="160" cy="310" r="14" class="f-d ln2"/>
+                <circle cx="160" cy="310" r="5" class="f-gold"/>
+              </g>
+            </g>
+
+            <!-- shaft -->
+            <g class="part" data-part="shaft" style="--pd:.06s">
+              <circle cx="671" cy="310" r="19" class="f-d ln"/>
+              <circle cx="729" cy="310" r="19" class="f-d ln"/>
+              <circle cx="671" cy="310" r="19" fill="none" stroke="#57dcc0" stroke-opacity=".45" stroke-width="1.2"/>
+              <circle cx="729" cy="310" r="19" fill="none" stroke="#57dcc0" stroke-opacity=".45" stroke-width="1.2"/>
+              <rect x="868" y="318" width="24" height="282" class="f-d ln"/>
+              <rect x="842" y="584" width="76" height="16" rx="4" class="f-m ln2"/>
+              <circle cx="880" cy="310" r="24" class="f-m ln"/>
+              <circle cx="880" cy="310" r="12" class="f-d ln2"/>
+              <rect x="160" y="303" width="850" height="14" rx="7" fill="url(#mShaft)" class="ln" stroke-width="1.8"/>
+              <line x1="204" y1="306.6" x2="996" y2="306.6" stroke="#7be6d1" stroke-opacity=".35" stroke-width="1.4"/>
+              <path class="ln3" d="M 764 310 L 792 310 M 924 310 L 948 310"/>
+            </g>
+
+            <!-- gearBig -->
+            <g class="part" data-part="gearBig" style="--pd:.1s">
+              <g class="rot" data-rot="gearBig">
+                <circle cx="430" cy="310" r="84" fill="#0f1b23" class="ln"/>
+                <g data-gen="gearBig"></g>
+                <g data-gen="gearBigHoles"></g>
+                <circle cx="430" cy="310" r="62" class="ln3" fill="none"/>
+                <circle cx="430" cy="310" r="30" class="f-m ln"/>
+                <circle cx="430" cy="310" r="13" class="f-d ln2"/>
+              </g>
+            </g>
+
+            <!-- gearSmall -->
+            <g class="part" data-part="gearSmall" style="--pd:.14s">
+              <rect x="421" y="494" width="18" height="30" class="f-m ln2"/>
+              <g class="rot" data-rot="gearSmall">
+                <circle cx="430" cy="455" r="42" fill="#10212b" class="ln"/>
+                <g data-gen="gearSmall"></g>
+                <circle cx="430" cy="455" r="20" class="ln3" fill="none"/>
+                <circle cx="430" cy="455" r="9" class="f-m ln2"/>
+              </g>
+            </g>
+
+            <!-- cam -->
+            <g class="part" data-part="cam" style="--pd:.16s">
+              <g class="rot" data-rot="cam">
+                <circle cx="580" cy="310" r="55" fill="#0f1b23" class="ln"/>
+                <g data-gen="cam"></g>
+                <circle cx="580" cy="310" r="36" class="ln3" fill="none"/>
+                <circle cx="580" cy="310" r="16" class="f-m ln"/>
+                <circle cx="580" cy="310" r="6" class="f-gold"/>
+              </g>
+            </g>
+
+            <!-- lever -->
+            <g class="part" data-part="lever" style="--pd:.2s">
+              <g class="rot" data-rot="lever">
+                <rect x="520" y="238" width="38" height="14" rx="5" class="f-m ln"/>
+                <path d="M 534 244 L 980 190" fill="none" stroke="#aec9c4" stroke-width="17" stroke-linecap="round"/>
+                <path d="M 534 244 L 980 190" fill="none" stroke="#182a33" stroke-width="12.4" stroke-linecap="round"/>
+                <path d="M 538 241.4 L 976 187.6" fill="none" stroke="#7be6d1" stroke-opacity=".3" stroke-width="1.4" stroke-linecap="round"/>
+                <rect x="556" y="229" width="46" height="10" rx="4" fill="#3b2e17" stroke="#d9a862" stroke-width="1.8"/>
+                <circle cx="980" cy="195" r="13" class="f-m ln"/>
+                <g data-rot="hammer">
+                  <rect x="973" y="204" width="14" height="102" fill="#16272f" stroke="#aec9c4" stroke-width="2"/>
+                  <rect x="965" y="240" width="30" height="10" rx="3" class="f-m ln2"/>
+                  <rect x="956" y="294" width="48" height="16" rx="4" class="f-m ln"/>
+                  <rect x="946" y="306" width="68" height="56" rx="9" fill="url(#mGoldG)" stroke="#d9a862" stroke-width="2.2"/>
+                  <path class="ln-gold" d="M 948 324 L 1012 324 M 948 344 L 1012 344" opacity=".55"/>
+                  <circle cx="980" cy="334" r="4" fill="#d9a862"/>
+                </g>
+              </g>
+            </g>
+
+            <!-- mortar -->
+            <g class="part" data-part="mortar" style="--pd:.22s">
+              <path class="ln f-d" d="M 862 482 L 846 590 Q 844 600 854 600 L 1106 600 Q 1116 600 1114 590 L 1098 482 Z"/>
+              <path class="ln2" d="M 872 502 L 1088 502"/>
+              <path class="ln f-m" d="M 892 376 L 886 484 L 1074 484 L 1068 376 Z"/>
+              <ellipse cx="980" cy="376" rx="88" ry="15" fill="#12212a" class="ln"/>
+              <ellipse cx="980" cy="378" rx="68" ry="10" fill="#050b0f" class="ln2"/>
+              <g class="grain">
+                <ellipse cx="966" cy="375" rx="6" ry="3.2" fill="#e7d7ae" transform="rotate(-18 966 375)"/>
+                <ellipse cx="988" cy="378" rx="6" ry="3.2" fill="#f2e4c0" transform="rotate(14 988 378)"/>
+                <ellipse cx="1002" cy="372" rx="5.4" ry="3" fill="#dcc994" transform="rotate(42 1002 372)"/>
+              </g>
+              <path class="ln3" d="M 902 404 L 900 470 M 1058 400 L 1060 472 M 932 424 L 934 476"/>
+            </g>
+
+            <!-- mill -->
+            <g class="part" data-part="mill" style="--pd:.24s">
+              <g class="mill-lower">
+                <ellipse cx="430" cy="604" rx="102" ry="22" fill="#0a1218" class="ln"/>
+                <path class="ln" fill="#0f1b23" d="M 324 579 L 324 604 A 106 24 0 0 0 536 604 L 536 579 Z"/>
+                <ellipse cx="430" cy="579" rx="106" ry="24" fill="#12212a" class="ln"/>
+                <ellipse cx="430" cy="579" rx="88" ry="19" class="ln3" fill="none"/>
+              </g>
+              <g class="mill-upper">
+                <path class="ln" fill="#13242e" d="M 330 543 L 330 571 A 100 23 0 0 0 530 571 L 530 543 Z"/>
+                <g data-gen="millTicks"></g>
+                <ellipse cx="430" cy="543" rx="100" ry="23" fill="#162a35" class="ln"/>
+                <ellipse cx="430" cy="543" rx="78" ry="17" class="ln2" fill="none"/>
+                <ellipse cx="430" cy="541" rx="15" ry="5" fill="#050b0f" class="ln2"/>
+                <g data-gen="millDots"></g>
+              </g>
+              <g class="dust">
+                <circle cx="543" cy="584" r="2.6" fill="#e7d7ae" class="dust-1"/>
+                <circle cx="552" cy="592" r="2" fill="#e7d7ae" class="dust-2"/>
+                <circle cx="538" cy="594" r="1.8" fill="#dcc994" class="dust-3"/>
+              </g>
+            </g>
+
+            <!-- callouts -->
+            <g class="callouts" aria-hidden="true">
+              <g class="callout" data-part="wheel" style="--cd:.12s">
+                <path class="co-line" d="M 20 130 L 72 170"/><circle cx="72" cy="170" r="3" class="co-dot"/>
+                <text class="co-title" x="-44" y="102"><tspan class="co-no">01</tspan> 立式水轮</text>
+                <text class="co-sub" x="-44" y="124">Ø 3.2 丈 · 16 叶板</text>
+              </g>
+              <g class="callout" data-part="lever" style="--cd:.2s">
+                <path class="co-line" d="M 592 112 L 626 114"/><circle cx="628" cy="114" r="4" class="co-dot"/>
+                <text class="co-title" x="512" y="84"><tspan class="co-no">04</tspan> 碓杆</text>
+                <text class="co-sub" x="512" y="106">杠杆比 1 : 1.5</text>
+              </g>
+              <g class="callout" data-part="gearBig" style="--cd:.16s">
+                <path class="co-line" d="M 522 160 L 506 160"/><circle cx="502" cy="160" r="4" class="co-dot"/>
+                <text class="co-title" x="528" y="154"><tspan class="co-no">06</tspan> 齿轮组</text>
+                <text class="co-sub" x="528" y="176">齿比 1 : 2 · 30 / 15 齿</text>
+              </g>
+              <g class="callout" data-part="shaft" style="--cd:.08s">
+                <path class="co-line" d="M 378 340 L 404 274"/><circle cx="404" cy="270" r="4" class="co-dot"/>
+                <text class="co-title" x="272" y="358"><tspan class="co-no">02</tspan> 主轴</text>
+                <text class="co-sub" x="272" y="380">贯通 8.4 丈 · 铁力木</text>
+              </g>
+              <g class="callout" data-part="cam" style="--cd:.24s">
+                <path class="co-line" d="M 694 398 L 634 390"/><circle cx="634" cy="390" r="4" class="co-dot"/>
+                <text class="co-title" x="704" y="410"><tspan class="co-no">03</tspan> 拨板凸轮</text>
+                <text class="co-sub" x="704" y="432">3 齿 · 错位 120°</text>
+              </g>
+              <g class="callout" data-part="mortar" style="--cd:.28s">
+                <path class="co-line" d="M 1082 330 L 1058 376"/><circle cx="1058" cy="376" r="4" class="co-dot"/>
+                <text class="co-title" x="1090" y="322"><tspan class="co-no">05</tspan> 碓头与石臼</text>
+                <text class="co-sub" x="1090" y="344">落击 24 次/分</text>
+              </g>
+              <g class="callout" data-part="mill" style="--cd:.32s">
+                <path class="co-line" d="M 368 700 L 424 642"/><circle cx="424" cy="642" r="4" class="co-dot"/>
+                <text class="co-title" x="286" y="714"><tspan class="co-no">07</tspan> 石磨</text>
+                <text class="co-sub" x="286" y="736">上扇 Ø 4 尺 · 16 rpm</text>
+              </g>
+              <g class="callout" data-part="flume" style="--cd:.36s">
+                <path class="co-line" d="M 56 690 L 40 636"/><circle cx="40" cy="636" r="4" class="co-dot"/>
+                <text class="co-title" x="-48" y="704"><tspan class="co-no">08</tspan> 水槽与尾水</text>
+                <text class="co-sub" x="-48" y="726">落差 3 尺 · 流量 0.6 m/s</text>
+              </g>
+            </g>
+          </svg>
+          <!-- /svg -->
+        </div>
+
+        <aside class="part-panel" aria-label="部件列表与说明">
+          <div class="panel-head"><span>部件 / PARTS</span><em id="millCount">08</em></div>
+          <ul class="part-list" data-parts="mill"></ul>
+          <div class="part-detail" id="millDetail"></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRODUCT 02 · 千里船 ============ -->
+<section class="product product-alt" id="ship">
+  <div class="container">
+    <header class="product-head reveal">
+      <div class="p-index"><span class="p-no">02</span><i class="p-rule"></i><span class="p-kicker">PRODUCT · 人力自航船</span></div>
+      <div class="p-head-grid">
+        <h2 class="p-title">千里船<span class="p-model p-model-gold">S1</span></h2>
+        <div class="p-side">
+          <p class="p-sub">不借风，不等潮。脚下的踏轮一转，船尾的明轮就把江水向后推。</p>
+          <ul class="p-chips"><li>纯人力驱动</li><li>明轮推进</li><li>无帆</li><li>日行百余里</li></ul>
+        </div>
+      </div>
+    </header>
+
+    <div class="stage reveal" style="--d:.08s">
+      <div class="stage-grid stage-grid-alt">
+        <div class="stage-canvas" id="shipScene">
+          <div class="stage-tools">
+            <button class="tbtn is-on" data-run aria-pressed="true"><i class="ic ic-play"></i><span data-run-label>运行中</span></button>
+            <button class="tbtn" data-explode aria-pressed="false"><i class="ic ic-explode"></i><span data-explode-label>拆解视图</span></button>
+          </div>
+          <div class="slot" role="group" aria-label="航速档位">
+            <span class="slot-cap">档位</span>
+            <button data-gear="0" aria-pressed="false">缓</button>
+            <button data-gear="1" class="is-on" aria-pressed="true">常</button>
+            <button data-gear="2" aria-pressed="false">疾</button>
+          </div>
+          <div class="hud hud-s1">
+            <span class="hud-cap">SPEED · 航速</span>
+            <span class="hud-num hud-num-big"><b data-speed>4.6</b><i>km/h</i></span>
+          </div>
+          <div class="hud hud-s2">
+            <span class="hud-cap">RANGE · 日行折算</span>
+            <span class="hud-num"><b data-daily>133</b><i>里 / 日</i></span>
+          </div>
+          <div class="hud hud-s3">
+            <span class="hud-cap">PADDLE · 明轮</span>
+            <span class="hud-num"><b data-rpm>12.8</b><i>rpm</i></span>
+          </div>
+          <p class="stage-note" data-hint>点击任意部件，或从左侧列表查看说明</p>
+
+          <!-- ======= 千里船 SVG ======= -->
+          <svg class="machine" id="shipSvg" viewBox="-60 -40 1320 840" role="img" aria-label="千里船 S1 侧视示意图：船尾半浸式明轮由舱内踏轮经齿轮与链传动驱动">
+            <defs>
+              <linearGradient id="sWater" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2fc7ac" stop-opacity=".20"/>
+                <stop offset=".4" stop-color="#177a6e" stop-opacity=".08"/>
+                <stop offset="1" stop-color="#0a3438" stop-opacity=".02"/>
+              </linearGradient>
+              <linearGradient id="sHull" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#152630"/><stop offset="1" stop-color="#0a141a"/>
+              </linearGradient>
+              <pattern id="sGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+                <path d="M48 0H0V48" fill="none" stroke="#e9e2d0" stroke-opacity=".045" stroke-width="1"/>
+              </pattern>
+            </defs>
+
+            <!-- backdrop -->
+            <g class="backdrop" aria-hidden="true">
+              <rect x="-60" y="-40" width="1320" height="840" fill="url(#sGrid)"/>
+              <path class="ln3" d="M -60 300 L 70 232 L 150 264 L 250 194 L 340 262 L 420 240 L 520 278 L 640 218 L 740 268 L 870 208 L 960 258 L 1060 230 L 1180 270 L 1260 256" opacity=".55"/>
+              <path class="ln3" d="M 380 136 q 10 -10 20 0 q 10 -10 20 0 M 470 118 q 8 -8 16 0 q 8 -8 16 0" opacity=".5"/>
+              <text x="-50" y="352" class="svg-note">新亭江 试航段 · 复原示意</text>
+              <rect x="-60" y="392" width="1320" height="408" fill="url(#sWater)"/>
+              <g class="wave-drift-slow"><path class="water-edge" data-gen="shipWave"></path></g>
+            </g>
+
+            <!-- rig: hull + inner + paddle + rudder (bobs) -->
+            <g id="shipRig">
+              <!-- inner drive (x-ray / exploded only) -->
+              <g class="part" data-part="chain" data-inner style="--pd:.06s">
+                <path class="chain-line" d="M 664 360 L 920 424"/>
+                <path class="chain-line" d="M 660 406 L 922 494"/>
+                <g class="rot" data-rot="shipMid">
+                  <circle cx="646" cy="381" r="24" fill="#0f1b23" class="ln"/>
+                  <g data-gen="shipMid"></g>
+                  <circle cx="646" cy="381" r="9" class="f-d ln2"/>
+                  <circle cx="646" cy="381" r="4" class="f-gold"/>
+                </g>
+              </g>
+
+              <g class="part" data-part="tread" data-inner style="--pd:.1s">
+                <g class="rot" data-rot="shipTread">
+                  <circle cx="570" cy="381" r="40" fill="#0f1b23" class="ln"/>
+                  <g data-gen="shipTread"></g>
+                  <circle cx="570" cy="381" r="14" class="f-m ln"/>
+                  <circle cx="570" cy="381" r="5" class="f-gold"/>
+                  <line x1="570" y1="381" x2="596" y2="357" stroke="#aec9c4" stroke-width="6" stroke-linecap="round"/>
+                  <line x1="570" y1="381" x2="544" y2="405" stroke="#aec9c4" stroke-width="6" stroke-linecap="round"/>
+                  <rect x="588" y="347" width="28" height="9" rx="4" class="f-gold"/>
+                  <rect x="524" y="399" width="28" height="9" rx="4" class="f-gold"/>
+                </g>
+              </g>
+
+              <!-- hull -->
+              <g class="part" data-part="hull" style="--pd:.12s">
+                <path d="M 170 258 C 214 310 320 334 470 338 L 700 338 C 812 336 902 316 975 262 C 962 330 900 384 780 398 L 520 406 C 390 404 270 360 208 302 C 190 284 179 268 170 258 Z" fill="url(#sHull)" stroke="#aec9c4" stroke-width="2.4" stroke-linejoin="round"/>
+                <path class="ln2" d="M 196 290 C 250 328 340 344 470 347 L 700 347 C 800 345 880 328 948 282"/>
+                <path class="ln3" d="M 236 322 C 330 368 470 384 600 382 C 730 380 840 362 912 318"/>
+                <path class="ln3" d="M 300 352 C 400 386 560 396 700 388 C 790 382 850 368 884 342"/>
+                <path class="ln-gold" fill="none" d="M 170 258 C 156 244 164 230 178 231 C 189 232 190 243 182 247 C 177 250 171 246 174 240"/>
+                <path class="ln-gold" fill="none" d="M 975 262 C 988 250 1001 253 998 265 C 996 275 984 274 984 266"/>
+                <!-- cabin -->
+                <path class="ln" fill="#0f1c25" d="M 430 338 C 444 290 500 276 560 276 C 620 276 676 290 690 338 Z"/>
+                <path class="ln2" d="M 470 334 C 478 310 490 292 506 283 M 520 332 C 524 306 530 290 540 278 M 570 331 L 570 277 M 620 332 C 616 306 610 290 600 279 M 656 334 C 648 310 636 292 620 284"/>
+                <path class="ln2" d="M 436 326 L 686 326"/>
+                <circle cx="560" cy="304" r="11" class="f-d ln2"/>
+                <line x1="549" y1="304" x2="571" y2="304" class="ln3"/>
+                <!-- bow rail -->
+                <path class="ln2" d="M 240 296 L 247 282 M 280 314 L 287 299 M 320 322 L 325 307 M 236 290 L 332 312"/>
+                <!-- flag -->
+                <line x1="770" y1="338" x2="770" y2="188" stroke="#aec9c4" stroke-width="2.2" stroke-linecap="round"/>
+                <circle cx="770" cy="186" r="4" class="f-gold"/>
+                <g class="flag">
+                  <path d="M 772 192 L 842 199 L 840 231 L 772 224 Z" fill="#b9492f" stroke="#e88a6c" stroke-width="1.2"/>
+                  <text x="784" y="219" class="flag-txt">千里</text>
+                </g>
+              </g>
+
+              <!-- paddle wheel -->
+              <g class="part" data-part="paddle" style="--pd:.18s">
+                <g class="rot" data-rot="shipPaddle">
+                  <circle cx="850" cy="398" r="40" fill="none" stroke="#9ab8b3" stroke-width="1.6"/>
+                  <circle cx="850" cy="398" r="84" class="ln" fill="none" stroke-width="2.4"/>
+                  <circle cx="850" cy="398" r="74" class="ln2" fill="none"/>
+                  <g data-gen="shipPaddle"></g>
+                  <circle cx="850" cy="398" r="18" class="f-m ln"/>
+                  <circle cx="850" cy="398" r="7" class="f-d ln2"/>
+                </g>
+              </g>
+
+              <!-- rudder -->
+              <g class="part" data-part="rudder" style="--pd:.14s">
+                <path class="ln ln-gold" fill="none" d="M 971 422 L 946 334"/>
+                <circle cx="946" cy="334" r="4" class="f-gold"/>
+                <g transform="rotate(7 975 422)">
+                  <rect x="969" y="416" width="13" height="106" rx="5" fill="#0f1b23" class="ln"/>
+                  <line x1="975.5" y1="440" x2="975.5" y2="500" class="ln2"/>
+                </g>
+              </g>
+            </g>
+
+            <!-- water foreground -->
+            <g class="water-front" pointer-events="none">
+              <rect x="-60" y="392" width="1320" height="408" fill="url(#sWater)"/>
+              <g class="ship-fx">
+                <path class="bow-wave" d="M 146 398 Q 176 386 214 395"/>
+                <path class="bow-wave bw2" d="M 122 405 Q 158 397 190 402"/>
+                <path class="wake w1" d="M 944 428 Q 984 416 1018 430"/>
+                <path class="wake w2" d="M 958 452 Q 1002 442 1044 456"/>
+                <g data-gen="shipMarks"></g>
+              </g>
+            </g>
+
+            <!-- callouts -->
+            <g class="callouts" aria-hidden="true">
+              <g class="callout" data-part="paddle" style="--cd:.12s">
+                <path class="co-line" d="M 1000 262 L 976 308"/><circle cx="976" cy="308" r="3" class="co-dot"/>
+                <text class="co-title" x="990" y="236"><tspan class="co-no">01</tspan> 明轮</text>
+                <text class="co-sub" x="990" y="258">Ø 9 尺 · 8 桨板</text>
+              </g>
+              <g class="callout" data-part="chain" style="--cd:.2s">
+                <path class="co-line" d="M 664 190 L 650 286"/><circle cx="650" cy="286" r="3" class="co-dot"/>
+                <text class="co-title" x="602" y="160"><tspan class="co-no">02</tspan> 链传动</text>
+                <text class="co-sub" x="602" y="182">中间齿轮 14 齿 · 双排链</text>
+              </g>
+              <g class="callout" data-part="tread" style="--cd:.16s">
+                <path class="co-line" d="M 410 200 L 474 268"/><circle cx="474" cy="268" r="3" class="co-dot"/>
+                <text class="co-title" x="330" y="172"><tspan class="co-no">03</tspan> 踏轮机组</text>
+                <text class="co-sub" x="330" y="194">双人并踏 · 18 齿</text>
+              </g>
+              <g class="callout" data-part="hull" style="--cd:.28s">
+                <path class="co-line" d="M 372 462 L 420 408"/><circle cx="420" cy="408" r="3" class="co-dot"/>
+                <text class="co-title" x="300" y="476"><tspan class="co-no">04</tspan> 船体与舱棚</text>
+                <text class="co-sub" x="300" y="498">长 8 丈 · 平底浅吃水</text>
+              </g>
+              <g class="callout" data-part="rudder" style="--cd:.24s">
+                <path class="co-line" d="M 992 556 L 1040 528"/><circle cx="1040" cy="528" r="3" class="co-dot"/>
+                <text class="co-title" x="990" y="572"><tspan class="co-no">05</tspan> 舵</text>
+                <text class="co-sub" x="990" y="594">可升降尾舵 · 单舵</text>
+              </g>
+            </g>
+          </svg>
+          <!-- /svg -->
+        </div>
+
+        <aside class="part-panel" aria-label="部件列表与说明">
+          <div class="panel-head"><span>部件 / PARTS</span><em id="shipCount">05</em></div>
+          <ul class="part-list" data-parts="ship"></ul>
+          <div class="part-detail" id="shipDetail"></div>
+        </aside>
+      </div>
+    </div>
+
+    <p class="stage-foot reveal">※ 图中结构、齿数与尺寸为便于演示的复原推演；「日行百余里」出自《南史·祖冲之传》。</p>
+  </div>
+</section>
+
+<!-- ============ DRIVE ============ -->
+<section class="drive" id="drive">
+  <div class="container">
+    <header class="sec-head reveal">
+      <div class="p-index"><span class="p-no p-no-gold">03</span><i class="p-rule"></i><span class="p-kicker">ARCHITECTURE · 传动架构</span></div>
+      <h2 class="sec-title">一套传动，两种做功。</h2>
+      <p class="sec-sub">祖冲之没有留下图纸，但能量怎么走，只有三步。<br>把这根链条读一遍，你就看懂了这台机器。</p>
+    </header>
+
+    <div class="drive-grid">
+      <article class="drive-card reveal" style="--d:.04s">
+        <div class="dc-top"><span class="dc-no">STEP 01</span>
+          <svg class="dc-ic" viewBox="0 0 88 88" aria-hidden="true">
+            <circle cx="44" cy="44" r="30" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="44" cy="44" r="18" fill="none" stroke="currentColor" stroke-width="1.2" stroke-opacity=".5"/>
+            <g stroke="currentColor" stroke-width="2"><path d="M44 14V28M44 60V74M14 44H28M60 44H74M23 23l10 10M55 55l10 10M65 23 55 33M33 55 23 65"/></g>
+            <circle cx="44" cy="44" r="5" fill="currentColor"/>
+            <path d="M2 62q8-6 16 0t16 0M68 70q8-6 16 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-opacity=".6"/>
+          </svg>
+        </div>
+        <h3 class="dc-title">取能<em>HARVEST</em></h3>
+        <p class="dc-body">立式水轮承接水流，半浸的桨轮承接人的体重。两者都是低转速、高扭矩的动力源——慢，但有劲。</p>
+        <div class="dc-flow"><span>输入</span><b>水位差 · 体重</b></div>
+      </article>
+
+      <article class="drive-card reveal" style="--d:.14s">
+        <div class="dc-top"><span class="dc-no">STEP 02</span>
+          <svg class="dc-ic" viewBox="0 0 88 88" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="34" cy="36" r="14"/><circle cx="34" cy="36" r="22" stroke-dasharray="5 4" stroke-width="3"/>
+              <circle cx="62" cy="58" r="9"/><circle cx="62" cy="58" r="14" stroke-dasharray="4 3" stroke-width="2.4"/>
+            </g>
+            <circle cx="34" cy="36" r="4" fill="currentColor"/><circle cx="62" cy="58" r="2.6" fill="currentColor"/>
+            <path d="M48 47l6 3" stroke="currentColor" stroke-width="1.2" stroke-opacity=".5"/>
+          </svg>
+        </div>
+        <h3 class="dc-title">传力<em>TRANSMIT</em></h3>
+        <p class="dc-body">主轴汇总扭矩，齿轮把转速 ×2 并换向，拨板凸轮把「转」改写成「敲」，杠杆再把行程放大 1.5 倍。</p>
+        <div class="dc-flow"><span>变换</span><b>转速 · 方向 · 节奏</b></div>
+      </article>
+
+      <article class="drive-card reveal" style="--d:.24s">
+        <div class="dc-top"><span class="dc-no">STEP 03</span>
+          <svg class="dc-ic" viewBox="0 0 88 88" aria-hidden="true">
+            <circle cx="26" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="2"/>
+            <g stroke="currentColor" stroke-width="2"><path d="M26 34v-10M26 66v8M10 50H2M42 50h8M15 39l-7-7M37 61l7 7M37 39l7-7M15 61l-7 7"/></g>
+            <circle cx="26" cy="50" r="4" fill="currentColor"/>
+            <path d="M60 22v26M54 22h12M52 48h16v18H52z" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M50 72q7-5 14 0M44 78q12-7 24 0" fill="none" stroke="currentColor" stroke-width="1.4" stroke-opacity=".6"/>
+          </svg>
+        </div>
+        <h3 class="dc-title">做功<em>DELIVER</em></h3>
+        <p class="dc-body">碓头落击脱壳，磨盘旋转成粉，桨板入水推船。输出各不相同，逻辑只有一句：把一种运动，改写成另一种。</p>
+        <div class="dc-flow"><span>输出</span><b>舂 · 磨 · 推</b></div>
+      </article>
+    </div>
+
+    <div class="torque reveal" aria-label="能量路径">
+      <span class="tq-cap">TORQUE PATH · 能量路径</span>
+      <div class="tq-track">
+        <span class="tq-node">水流 <b>0.6 m/s</b></span><i>→</i>
+        <span class="tq-node">水轮 <b>8 rpm</b></span><i>→</i>
+        <span class="tq-node">齿轮 <b>×2</b></span><i>→</i>
+        <span class="tq-node">凸轮 <b>3 击 / 转</b></span><i>→</i>
+        <span class="tq-node">碓 <b>24 击 / 分</b></span><i>+</i>
+        <span class="tq-node">磨 <b>16 rpm</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPECS ============ -->
+<section class="specs" id="specs">
+  <div class="container">
+    <header class="sec-head reveal">
+      <div class="p-index"><span class="p-no">04</span><i class="p-rule"></i><span class="p-kicker">SPECIFICATIONS · 规格对照</span></div>
+      <h2 class="sec-title">两台机器，一张参数表。</h2>
+      <p class="sec-sub">标「推算」者，为复原设计参数，并非史料记载；标「史载」者为文献原文。</p>
+    </header>
+
+    <div class="spec-wrap reveal" tabindex="0" role="region" aria-label="规格对照表，可横向滚动">
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th scope="col"><span class="th-cap">PARAMETER</span></th>
+            <th scope="col"><span class="th-name">水碓磨 <i>M1</i></span><span class="th-cap">水力加工中心</span></th>
+            <th scope="col"><span class="th-name">千里船 <i class="i-gold">S1</i></span><span class="th-cap">人力自航船</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">动力来源</th><td>流水 · 立式水轮</td><td>人力 · 双人踏轮</td></tr>
+          <tr><th scope="row">输入条件</th><td>水位差 ≥ 3 尺 · 流速 ≥ 0.5 m/s <span class="tag">推算</span></td><td>踏频 20–30 次/分 <span class="tag">推算</span></td></tr>
+          <tr><th scope="row">传动路径</th><td>水轮 → 主轴 → 凸轮 / 齿轮 → 碓 · 磨</td><td>踏轮 → 中间齿轮 → 链 → 明轮</td></tr>
+          <tr><th scope="row">额定输出</th><td>落击 24 次/分 · 磨盘 16 rpm <span class="tag">推算</span></td><td>明轮 9–17 rpm <span class="tag">推算</span></td></tr>
+          <tr><th scope="row">做功形式</th><td>舂米脱壳 · 麦豆研磨</td><td>推进 · 逆风逆流皆可</td></tr>
+          <tr><th scope="row">性能折算</th><td>一具水轮驱动八碓两磨 <span class="tag">推算</span></td><td>日行百余里 ≈ 54 km / 日 <span class="tag">折算</span></td></tr>
+          <tr><th scope="row">原始记载</th><td>「于乐游苑造水碓磨，世祖亲自临视。」<span class="tag tag-hist">史载</span></td><td>「又造千里船，于新亭江试之，日行百余里。」<span class="tag tag-hist">史载</span></td></tr>
+          <tr><th scope="row">发布状态</th><td><span class="pill pill-jade">可预约试机</span></td><td><span class="pill pill-jade">可预约试航</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="footnote reveal">文献依据：《南史·祖冲之传》《南齐书》。长度按 1 尺 ≈ 0.232 m、1 丈 = 10 尺、南朝 1 里 ≈ 416 m 折算；日行按每日 12 小时折算。</p>
+  </div>
+</section>
+
+<!-- ============ HERITAGE ============ -->
+<section class="heritage" id="heritage">
+  <div class="container">
+    <header class="sec-head reveal">
+      <div class="p-index"><span class="p-no p-no-gold">05</span><i class="p-rule"></i><span class="p-kicker">HERITAGE · 沿革</span></div>
+      <h2 class="sec-title">一个被低估的工程师。</h2>
+      <p class="sec-sub">祖冲之（429–500），字文远，范阳遒人，生于建康。数学家、天文学家、机械制造家——在这个页面里，我们更愿意叫他：首席工程师。</p>
+    </header>
+
+    <div class="timeline" id="timeline">
+      <div class="tl-track"><i class="tl-fill"></i></div>
+      <ol class="tl-list">
+        <li class="tl-item">
+          <span class="tl-year">429</span><span class="tl-dot"></span>
+          <h3>生于建康</h3>
+          <p>祖上范阳遒县，南渡后世代掌历法。少年时「专功数术，搜炼古今」。</p>
+        </li>
+        <li class="tl-item">
+          <span class="tl-year">约 462</span><span class="tl-dot"></span>
+          <h3>大明历</h3>
+          <p>首次把岁差引入历法，定回归年 365.2428 日。</p>
+        </li>
+        <li class="tl-item tl-item-key">
+          <span class="tl-year">约 465</span><span class="tl-dot"></span>
+          <h3>圆周率</h3>
+          <p>3.1415926 &lt; π &lt; 3.1415927，并以 355/113 为密率。纪录保持约九百年。</p>
+        </li>
+        <li class="tl-item">
+          <span class="tl-year">477</span><span class="tl-dot"></span>
+          <h3>指南车</h3>
+          <p>「圆转不穷，而司方如一。」一台纯机械的定向装置。</p>
+        </li>
+        <li class="tl-item tl-item-key">
+          <span class="tl-year">约 488</span><span class="tl-dot"></span>
+          <h3>水碓磨</h3>
+          <p>「于乐游苑造水碓磨，世祖亲自临视。」本页 01 号产品的原型。</p>
+        </li>
+        <li class="tl-item tl-item-key">
+          <span class="tl-year">约 490</span><span class="tl-dot"></span>
+          <h3>千里船</h3>
+          <p>「于新亭江试之，日行百余里。」本页 02 号产品的原型。</p>
+        </li>
+      </ol>
+    </div>
+
+    <div class="quotes">
+      <figure class="quote reveal">
+        <blockquote>于乐游苑造水碓磨，世祖亲自临视。</blockquote>
+        <figcaption>《南史·祖冲之传》</figcaption>
+      </figure>
+      <figure class="quote reveal" style="--d:.1s">
+        <blockquote>又造千里船，于新亭江试之，日行百余里。</blockquote>
+        <figcaption>《南史·祖冲之传》</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LAUNCH ============ -->
+<section class="launch" id="launch">
+  <div class="container">
+    <div class="launch-card reveal">
+      <span class="launch-pi" aria-hidden="true">π</span>
+      <div class="launch-main">
+        <p class="eyebrow"><span class="pulse"></span>π DAY · 2027.03.14 · 建康 新亭江</p>
+        <h2 class="launch-title">来新亭江，<br>看它转起来。</h2>
+        <p class="launch-desc">现场启动水碓磨 M1，并由千里船 S1 完成一次江面试航。<br>座位按 π 的前七位编号，先到先得。</p>
+        <form class="signup" id="signup" novalidate>
+          <label class="sr-only" for="email">邮箱</label>
+          <div class="signup-row">
+            <input id="email" name="email" type="email" placeholder="你的邮箱地址" autocomplete="email" inputmode="email">
+            <button class="btn btn-gold" type="submit"><span>预约现场席位</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+          <p class="signup-msg" id="signupMsg" role="status" aria-live="polite">演示页面：不会真正发送或保存你的邮箱。</p>
+        </form>
+      </div>
+      <aside class="launch-info">
+        <dl>
+          <div><dt>DATE</dt><dd>2027.03.14 <span>周日 · 14:00</span></dd></div>
+          <div><dt>PLACE</dt><dd>建康 · 新亭江畔 <span>今南京 雨花台区</span></dd></div>
+          <div><dt>AGENDA</dt><dd class="agenda">
+            <span><b>14:00</b>水碓磨 M1 启机</span>
+            <span><b>15:30</b>千里船 S1 试航</span>
+            <span><b>16:30</b>传动架构拆解讲解</span>
+          </dd></div>
+          <div><dt>NOTE</dt><dd>凭 π 的前七位入场 <span>3 1 4 1 5 9 2</span></dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="回到顶部">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20.5" fill="none" stroke="currentColor" stroke-opacity=".4"/><circle cx="22" cy="22" r="16" fill="none" stroke="currentColor" stroke-opacity=".16" stroke-dasharray="1 4"/><text x="22" y="30.5" text-anchor="middle">π</text></svg>
+          </span>
+          <span class="brand-txt">祖冲之科技<em>ZU CHONGZHI TECHNOLOGY</em></span>
+        </a>
+        <p>把一千五百年前的机械原理，<br>重新做成今天能用的产品。</p>
+      </div>
+      <nav class="footer-cols" aria-label="页脚导航">
+        <div><h4>产品</h4><a href="#mill">水碓磨 M1</a><a href="#ship">千里船 S1</a><a href="#specs">规格对照</a></div>
+        <div><h4>技术</h4><a href="#drive">传动架构</a><a href="#mill">部件拆解</a><a href="#ship">运行演示</a></div>
+        <div><h4>公司</h4><a href="#heritage">沿革</a><a href="#launch">发布会</a><a href="#top">回到顶部 ↑</a></div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2027 祖冲之科技 · 概念设计稿</span>
+      <span class="fb-mid">非商业发布 · 参数以「推算 / 史载」标注 · 引文出自《南史·祖冲之传》</span>
+      <span class="fb-pi">π = 3.1415926…</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<a class="blind-return" href="../index.html" aria-label="返回盲测导航" title="返回盲测导航">
+  <span class="blind-return__icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M11.5 4.5 6 10l5.5 5.5M6.5 10h8"/></svg></span>
+  <span>返回盲测导航</span>
+</a>
+<script src="../assets/return.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="双页盲测入口：任选演示A或演示B，自由浏览、点击与体验，再给出你的真实判断。">
+  <meta name="theme-color" content="#f2efe8">
+  <title>盲测导航｜演示 A · 演示 B</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171717'/%3E%3Ctext x='32' y='41' font-size='25' font-family='Georgia,serif' font-weight='700' fill='%23f2efe8' text-anchor='middle'%3EA%2FB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./assets/nav.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="./index.html" aria-label="双页盲测首页">
+        <span class="brand__mark" aria-hidden="true"><b>A</b><i>/</i><b>B</b></span>
+        <span class="brand__text">
+          <strong>双页盲测</strong>
+          <small>BLIND COMPARISON</small>
+        </span>
+      </a>
+
+      <div class="topbar__right">
+        <div class="progress" id="progress" role="status" aria-live="polite" aria-label="体验进度：0 / 2">
+          <span class="progress__label">已体验</span>
+          <span class="progress__num"><b id="progressCount">0</b><i>/ 2</i></span>
+          <span class="progress__dots" aria-hidden="true">
+            <i data-dot="a"></i>
+            <i data-dot="b"></i>
+          </span>
+        </div>
+        <a class="topbar__link" href="#how">
+          体验说明
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v10M4 8.5l4 4 4-4"/></svg>
+        </a>
+      </div>
+    </header>
+
+    <main class="stage" id="main">
+      <section class="intro" aria-labelledby="pageTitle">
+        <div class="intro__lead">
+          <p class="eyebrow"><span>BLIND REVIEW</span><i aria-hidden="true"></i><span>VOL. 01</span></p>
+          <h1 id="pageTitle"><span class="title-line">先看，</span><span class="title-line"><em>再判断</em><span class="title-dot">。</span></span></h1>
+          <p class="lede">这里有两份围绕同一主题独立完成的页面。它们的署名已被隐去，只留下 <b>演示A</b> 与 <b>演示B</b>。请分别进入，像真实访客一样浏览、点击与体验，再给出你的判断。</p>
+        </div>
+
+        <aside class="howto" id="how" aria-labelledby="howtoTitle">
+          <div class="howto__head">
+            <span class="howto__en">HOW IT WORKS</span>
+            <h2 id="howtoTitle">体验说明</h2>
+          </div>
+          <ol class="steps">
+            <li>
+              <span class="steps__no">01</span>
+              <div>
+                <strong>任选一个进入</strong>
+                <p>演示A与演示B都是完整页面，没有先后之分。</p>
+              </div>
+            </li>
+            <li>
+              <span class="steps__no">02</span>
+              <div>
+                <strong>按真实方式浏览</strong>
+                <p>滚动、点击、操作控件，留意内容、交互与细节。</p>
+              </div>
+            </li>
+            <li>
+              <span class="steps__no">03</span>
+              <div>
+                <strong>返回，再体验另一个</strong>
+                <p>演示页左下角设有返回按钮，可随时回到这里。</p>
+              </div>
+            </li>
+          </ol>
+        </aside>
+      </section>
+
+      <section class="specimens" aria-label="选择要体验的演示">
+        <a class="specimen" href="./demo-a/index.html" data-demo="a" aria-label="进入演示A">
+          <div class="specimen__top">
+            <span class="specimen__no">SPECIMEN <b>01</b></span>
+            <span class="specimen__status" data-status="a"><i aria-hidden="true"></i><span>未体验</span></span>
+          </div>
+
+          <div class="specimen__body" aria-hidden="true">
+            <span class="specimen__letter">A</span>
+            <span class="specimen__stamp">BLIND REVIEW · MMXXVI</span>
+          </div>
+
+          <div class="specimen__foot">
+            <div class="specimen__title">
+              <span class="specimen__kicker">独立页面 · 自由浏览</span>
+              <h2>演示 A</h2>
+            </div>
+            <span class="specimen__cta">
+              <span>进入体验</span>
+              <i aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 12h13M12.5 6.5 18 12l-5.5 5.5"/></svg>
+              </i>
+            </span>
+          </div>
+        </a>
+
+        <a class="specimen" href="./demo-b/index.html" data-demo="b" aria-label="进入演示B">
+          <div class="specimen__top">
+            <span class="specimen__no">SPECIMEN <b>02</b></span>
+            <span class="specimen__status" data-status="b"><i aria-hidden="true"></i><span>未体验</span></span>
+          </div>
+
+          <div class="specimen__body" aria-hidden="true">
+            <span class="specimen__letter">B</span>
+            <span class="specimen__stamp">BLIND REVIEW · MMXXVI</span>
+          </div>
+
+          <div class="specimen__foot">
+            <div class="specimen__title">
+              <span class="specimen__kicker">独立页面 · 自由浏览</span>
+              <h2>演示 B</h2>
+            </div>
+            <span class="specimen__cta">
+              <span>进入体验</span>
+              <i aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 12h13M12.5 6.5 18 12l-5.5 5.5"/></svg>
+              </i>
+            </span>
+          </div>
+        </a>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p class="foot__note"><span>提示</span>两个页面均为独立完整版本，请按你的真实感受评价，不必寻找“标准答案”。</p>
+      <div class="foot__meta">
+        <span>无需登录 · 不收集个人信息</span>
+        <button class="reset" id="resetProgress" type="button" hidden>清除体验记录</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./assets/nav.js"></script>
+</body>
+</html>
